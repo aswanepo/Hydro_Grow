@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hydroponic Mix Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="side">
+      <div class="brand">
+        <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path d="M16 3c5 6 8 10 8 14a8 8 0 0 1-16 0c0-4 3-8 8-14z" fill="#5cc8d7"/><path d="M16 12v13M16 18l4-3M16 21l-4-3" stroke="#0e1f24" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
+        <div><h1>Mix Calculator</h1><p>Hydroponic nutrients</p></div>
+      </div>
+
+      <div class="field"><label for="line">Nutrient line</label><select id="line"></select></div>
+      <div class="field"><label for="stage">Growth stage</label><select id="stage"></select></div>
+      <div class="row2">
+        <div class="field"><label for="week">Week</label><select id="week"></select></div>
+        <div class="field"><label for="tank">Tank (L)</label><input id="tank" type="number" min="1" step="1" value="20" /></div>
+      </div>
+      <div class="field"><label for="ph_water">Source water pH</label><input id="ph_water" type="number" min="0" max="14" step="0.1" placeholder="e.g. 7.4" /></div>
+      <div class="field"><label for="buffer">Water hardness</label><select id="buffer"></select></div>
+      <div class="field" id="water-field"><label for="water">GH Micro water type</label>
+        <select id="water"><option value="soft">Soft water</option><option value="hard">Hard water</option></select>
+      </div>
+      <p class="hint">Adjust pH after all nutrients are mixed in.</p>
+    </aside>
+
+    <main class="main" id="results"></main>
+  </div>
+  <script src="calc.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
